@@ -24,5 +24,3 @@ Siin on otseteed kõige olulisemate teemade juurde:
 
     🎨 [Kujundusnõuded ja meediaformaadid|Media-Requirements] (INSERT LINK)
     Ülevaade, millises suuruses pilte/videoid kasutada, et need ekraanidel head välja näeksid.
-
-# 📜 Üldine
