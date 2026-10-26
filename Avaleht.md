@@ -7,19 +7,20 @@ Siit leiad kõik vajalikud juhised ja parimad praktikad alates esmasest seadista
 
 Siin on otseteed kõige olulisemate teemade juurde:
 
+    📜 [Üldine] (INSERT LINK)
+    Mis on Yodeck? Ja kuidas see töötab?
 
-
-    🚀 [INSERT LINK] (Sisu, paigutused ja esitusloendid|Playlists)
+    🚀 [Riistvara ja algseadistus|Setup] (INSERT LINK)
     Kuidas uut Yodeck Playerit (või Raspberry Pi-d) ühendada, seadistada ja portaali lisada.
 
-    🖼️ [INSERT LINK] (Sisu, paigutused ja esitusloendid|Playlists)
+    🖼️ [Sisu, paigutused ja esitusloendid|Playlists] (INSERT LINK)
     Kuidas laadida üles pilte ja videoid, luua ekraanipaigutusi (layouts) ning panna kokku esitusloendeid (playlists).
 
-    📅 [INSERT LINK] (Ajakavade seadistamine|Schedules)
+    📅 [Ajakavade seadistamine|Schedules] (INSERT LINK)
     Juhised sisu kuvamise planeerimiseks (kellaajad, nädalapäevad, erisündmused).
 
-    🛠️ [INSERT LINK] (Veaotsing ja KKK|Troubleshooting)
+    🛠️ [Veaotsing ja KKK|Troubleshooting] (INSERT LINK)
     Mida teha, kui ekraan on must, sisu ei uuene või mängija näitab, et on offline.
 
-    🎨 [INSERT LINK] (Kujundusnõuded ja meediaformaadid|Media-Requirements)
+    🎨 [Kujundusnõuded ja meediaformaadid|Media-Requirements] (INSERT LINK)
     Ülevaade, millises suuruses pilte/videoid kasutada, et need ekraanidel head välja näeksid.
