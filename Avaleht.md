@@ -9,7 +9,7 @@ Siin on otseteed kõige olulisemate teemade juurde:
 
     📜 [Üldine] (INSERT LINK)
     Mis on Yodeck? Ja kuidas see töötab?
-
+ 
     🚀 [Riistvara ja algseadistus|Setup] (INSERT LINK)
     Kuidas uut Yodeck Playerit (või Raspberry Pi-d) ühendada, seadistada ja portaali lisada.
 
