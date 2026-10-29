@@ -16,5 +16,5 @@ Siin on otseteed kõige olulisemate teemade juurde:
  ### [🖼️Sisu, paigutused ja esitusloendid](https://github.com/Jarekmandre/Yodeck-docs/wiki/%F0%9F%96%BC%EF%B8%8F-Sisu,-paigutused-ja-esitusloendid)
  Kuidas laadida üles pilte ja videoid, luua ekraanipaigutusi (layouts) ning panna kokku esitusloendeid (playlists).
 
- ### [📅Ajakavade seadistamine](INSERT LINK)
+ ### [📅Ajakavade seadistamine](https://github.com/Jarekmandre/Yodeck-docs/wiki/%F0%9F%93%85Ajakavade-seadistamine)
  Juhised sisu kuvamise planeerimiseks (kellaajad, nädalapäevad, erisündmused).
